@@ -1,4 +1,4 @@
-# Simple Python Chatbot (Gemini-Powered)
+# Simple Python Chatbot
 
 A beginner-friendly, text-based Python chatbot built in Visual Studio Code. It combines rule-based conditional logic for common commands and greetings with the Gemini API free tier (loaded from a `.env` file) for open-ended questions.
 
@@ -6,7 +6,7 @@ A beginner-friendly, text-based Python chatbot built in Visual Studio Code. It c
 
 - **Conversational Initialization:** Welcomes the user, asks for their name, and personalizes greetings.
 - **Hybrid Response Flow:** Uses `if-elif-else` logic for greetings, identity questions, thanks, help, blank inputs, and exit commands, and falls back to Gemini for unsupported/general questions.
-- **Continuous Loop:** Supports multi-turn conversations in a `while` loop until the user types `exit`, `quit`, `bye`, or `goodbye`.
+- **Continuous Loop:** Supports multi-turn conversations in a `while` loop until the user types `exit` or `quit`.
 - **Input & Edge-Case Handling:** Normalizes casing and whitespace, handles empty inputs gracefully, and catches API/rate-limit errors.
 - **Secret Management:** Reads `GEMINI_API_KEY` from a local `.env` file via `python-dotenv` while keeping `.env` excluded from Git.
 
@@ -32,7 +32,7 @@ Simple-Python-Chatbot/
 Run the following commands in the VS Code terminal:
 
 1. **Clone the repository:**
-   git clone https://github.com/YOUR_USERNAME/Simple-Python-Chatbot.git
+   git clone [https://github.com/YOUR_USERNAME/Simple-Python-Chatbot.git](https://github.com/PadmajaNaik14/AI_ML_Project_Assignment_01_Simple_Chatbot)
    cd Simple-Python-Chatbot
 
 2. **Create a virtual environment:**
