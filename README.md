@@ -32,7 +32,7 @@ Simple-Python-Chatbot/
 Run the following commands in the VS Code terminal:
 
 1. **Clone the repository:**
-   git clone [https://github.com/YOUR_USERNAME/Simple-Python-Chatbot.git](https://github.com/PadmajaNaik14/AI_ML_Project_Assignment_01_Simple_Chatbot)
+   git clone https://github.com/PadmajaNaik14/AI_ML_Project_Assignment_01_Simple_Chatbot
    cd Simple-Python-Chatbot
 
 2. **Create a virtual environment:**
