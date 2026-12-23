@@ -56,5 +56,6 @@ Run the following commands in the VS Code terminal:
 python chatbot.py
 
 ## Sample Execution Output
+<img width="983" height="291" alt="Screenshot AI 1" src="https://github.com/user-attachments/assets/0e82b8f0-86bf-4690-8082-c83f2174339a" />
 
 
