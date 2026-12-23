@@ -27,8 +27,10 @@ Simple-Python-Chatbot/
 ├── README.md
 
 ├── requirements.txt
+
 ├── .gitignore
-└── screenshot
+
+└── output screenshot
 
 ## Setup & Virtual Environment
 
@@ -38,6 +40,8 @@ Run the following commands in the VS Code terminal:
 
    
    git clone https://github.com/PadmajaNaik14/AI_ML_Project_Assignment_01_Simple_Chatbot
+
+   
    cd Simple-Python-Chatbot
 
 3. **Create a virtual environment:**
