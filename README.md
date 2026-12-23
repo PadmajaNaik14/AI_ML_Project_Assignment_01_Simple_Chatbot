@@ -21,8 +21,11 @@ A beginner-friendly, text-based Python chatbot built in Visual Studio Code. It c
 ## Project Structure
 
 Simple-Python-Chatbot/
+
 ├── chatbot.py
+
 ├── README.md
+
 ├── requirements.txt
 ├── .gitignore
 └── screenshot
@@ -32,22 +35,24 @@ Simple-Python-Chatbot/
 Run the following commands in the VS Code terminal:
 
 1. **Clone the repository:**
+
+   
    git clone https://github.com/PadmajaNaik14/AI_ML_Project_Assignment_01_Simple_Chatbot
    cd Simple-Python-Chatbot
 
-2. **Create a virtual environment:**
+3. **Create a virtual environment:**
    python -m venv venv
 
-3. **Activate the virtual environment:**
+4. **Activate the virtual environment:**
    - **Windows (CMD):** `venv\Scripts\activate.bat`
    - **Windows (PowerShell):** `venv\Scripts\Activate.ps1`
    - **macOS / Linux:** `source venv/bin/activate`
 
-4. **Install dependencies:**
+5. **Install dependencies:**
    pip install --upgrade pip
    pip install -r requirements.txt
 
-5. **Configure the `.env` file:**
+6. **Configure the `.env` file:**
    Create a `.env` file in the project root (do **not** commit it to GitHub):
    GEMINI_API_KEY=your_api_key_here
 
